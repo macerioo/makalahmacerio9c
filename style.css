@@ -1,0 +1,151 @@
+body{
+    margin:0;
+    font-family: 'Poppins', sans-serif;
+    background-image: url("bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+header{
+    text-align: center;
+    box-shadow: 5px 5px 5px rgba(0,0,0,0.2);
+    background-color: rgb(245, 244, 237);
+}
+
+nav{
+    padding: 12px;
+    box-shadow: 0px 2px 5px 2px rgba(0,0,0,0.2);
+    background-color: rgba(85, 40, 0, 0.9);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+    padding: 5px 20px;
+    font-size: 16px;
+    font-family: 'Poppins', sans-serif;
+    transition: 0.3s;
+    border-radius: 10px;
+}
+
+nav a:hover{
+    background-color: rgba(150, 70, 0, 0.8);
+    transform: scale(1.1);
+    box-shadow: 0px 1px 5px rgba(255,255,255,0.5);
+}
+
+.home{
+    background-image: url(cover.png);
+    height: 600px;
+    background-size: cover;
+    background-position: center;
+    padding-top: 80px;
+}
+
+.deskripsiHome{
+    width: 40%;
+    margin-left: 50px;
+    font-size: 20px;
+}
+
+.deskripsiHome h1{
+    color: rgb(255, 220, 155);
+}
+
+.deskripsiHome h3{
+    color: rgb(85, 40, 0);
+}
+
+.deskripsiHome p{
+    color: black;
+}
+
+.deskripsiHome a{
+    text-decoration: none;
+    color: white;
+    background-color: rgb(100, 50, 0);
+    padding: 10px 30px;
+    border-radius: 30px;
+    border: 2px solid rgb(50, 25, 0);
+}
+
+.deskripsiHome a:hover{
+    padding: 11px 31px;
+}
+
+.containerAbout{
+    width: 50%;
+    margin: auto;
+    padding: 50px 20px;
+    background-color: beige;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.containerAbout img{
+    height: 300px;
+}
+
+section.howto{
+    min-height: 640px;
+    padding-top: 100px;
+}
+
+.deskHowto{
+    display: flex;
+    width: 60%;
+    margin: auto;
+}
+
+.howto img{
+    height: 500px;
+}
+
+.dokumentasi{
+    margin:20px;
+}
+
+.cardProfile{
+    background-color: rgb(255, 215, 135);
+    padding: 15px;
+    width: 300px;
+    margin: auto;
+    text-align: center;
+    border-radius: 15px;
+}
+
+.imgProfile img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.medsos{
+    width: 100%;
+    text-align: center;
+    height:40px;
+    padding-top: 5px;
+    background-color: bisque;
+}
+
+.medsos a{
+    text-decoration: none;
+    padding: 10px;
+    font-size: 24px;
+}
+
+section{
+    padding:120px 0;
+}
+
+html{
+    scroll-behavior: smooth;
+}
